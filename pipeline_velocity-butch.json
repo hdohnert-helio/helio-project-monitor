@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T18:44:29.671899Z",
+  "generated_at": "2026-11-29T19:04:37.324655Z",
   "cutoff": "2026-04-16T00:00:00-04:00",
   "project_count": 26,
   "transitions": [
@@ -98,7 +98,7 @@
       "sample_count": 14,
       "open_count": 2,
       "median_days": 7.655135625312499,
-      "p75_days": 15.800988537256945
+      "p75_days": 16.561471634097224
     },
     {
       "stage": "Inspection",
