@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T23:58:03.067786Z",
+  "generated_at": "2026-12-02T08:36:48.400270Z",
   "cutoff": "2026-04-16T00:00:00-04:00",
   "project_count": 26,
   "transitions": [
@@ -74,10 +74,10 @@
     },
     {
       "stage": "Interconnection",
-      "sample_count": 39,
-      "open_count": 0,
-      "median_days": 15.240443519456019,
-      "p75_days": 25.892737226788192
+      "sample_count": 40,
+      "open_count": 1,
+      "median_days": 14.658281473883102,
+      "p75_days": 25.428398565951966
     },
     {
       "stage": "Permitting",
