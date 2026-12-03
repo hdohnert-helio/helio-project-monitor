@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T08:36:48.400270Z",
+  "generated_at": "2026-12-03T13:11:34.324013Z",
   "cutoff": "2026-04-16T00:00:00-04:00",
   "project_count": 8,
   "transitions": [
@@ -91,7 +91,7 @@
       "sample_count": 11,
       "open_count": 3,
       "median_days": 18.192376506296295,
-      "p75_days": 36.03762718109954
+      "p75_days": 37.22843648368056
     },
     {
       "stage": "Active Installation",
@@ -111,7 +111,7 @@
       "stage": "Witness Test / PTO",
       "sample_count": 4,
       "open_count": 1,
-      "median_days": 28.362073128506943,
+      "median_days": 28.957477779797454,
       "p75_days": 42.78918971128472
     },
     {
