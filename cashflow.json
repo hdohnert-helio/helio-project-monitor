@@ -1,134 +1,153 @@
 {
-  "generated_at": "2026-12-06T19:07:18.370243Z",
-  "today": "2026-12-06",
+  "generated_at": "2026-12-08T00:24:12.632261Z",
+  "today": "2026-12-08",
   "weeks": [
     {
       "index": 0,
-      "start": "2026-11-30",
-      "end": "2026-12-06",
-      "label": "Wk 11/30"
-    },
-    {
-      "index": 1,
       "start": "2026-12-07",
       "end": "2026-12-13",
       "label": "Wk 12/07"
     },
     {
-      "index": 2,
+      "index": 1,
       "start": "2026-12-14",
       "end": "2026-12-20",
       "label": "Wk 12/14"
     },
     {
-      "index": 3,
+      "index": 2,
       "start": "2026-12-21",
       "end": "2026-12-27",
       "label": "Wk 12/21"
     },
     {
-      "index": 4,
+      "index": 3,
       "start": "2026-12-28",
       "end": "2027-01-03",
       "label": "Wk 12/28"
     },
     {
-      "index": 5,
+      "index": 4,
       "start": "2027-01-04",
       "end": "2027-01-10",
       "label": "Wk 01/04"
     },
     {
-      "index": 6,
+      "index": 5,
       "start": "2027-01-11",
       "end": "2027-01-17",
       "label": "Wk 01/11"
     },
     {
-      "index": 7,
+      "index": 6,
       "start": "2027-01-18",
       "end": "2027-01-24",
       "label": "Wk 01/18"
     },
     {
-      "index": 8,
+      "index": 7,
       "start": "2027-01-25",
       "end": "2027-01-31",
       "label": "Wk 01/25"
     },
     {
-      "index": 9,
+      "index": 8,
       "start": "2027-02-01",
       "end": "2027-02-07",
       "label": "Wk 02/01"
     },
     {
-      "index": 10,
+      "index": 9,
       "start": "2027-02-08",
       "end": "2027-02-14",
       "label": "Wk 02/08"
     },
     {
-      "index": 11,
+      "index": 10,
       "start": "2027-02-15",
       "end": "2027-02-21",
       "label": "Wk 02/15"
+    },
+    {
+      "index": 11,
+      "start": "2027-02-22",
+      "end": "2027-02-28",
+      "label": "Wk 02/22"
     }
   ],
   "weekly_totals": {
-    "Wk 11/30": 79355.7,
-    "Wk 12/07": 67920.0,
-    "Wk 12/14": 26451.9,
-    "Wk 12/21": 88995.68,
-    "Wk 12/28": 51617.19,
-    "Wk 01/04": 50441.76,
-    "Wk 01/11": 9632.0,
-    "Wk 01/18": 32518.32,
-    "Wk 01/25": 0.0,
+    "Wk 12/07": 118831.2,
+    "Wk 12/14": 0.0,
+    "Wk 12/21": 92807.58,
+    "Wk 12/28": 74257.19,
+    "Wk 01/04": 0.0,
+    "Wk 01/11": 60073.76,
+    "Wk 01/18": 0.0,
+    "Wk 01/25": 72942.0,
     "Wk 02/01": 0.0,
     "Wk 02/08": 0.0,
-    "Wk 02/15": 8129.58,
-    "Past-due": 124980.38,
+    "Wk 02/15": 18235.5,
+    "Wk 02/22": 0.0,
+    "Past-due": 46104.8,
     "Beyond 12 wks": 0.0,
-    "Received": 598697.17
+    "Received": 706017.25
   },
   "summary": {
     "project_count": 22,
-    "total_outstanding": 645243.31,
-    "total_collected": 598697.17,
-    "received": 598697.17,
-    "this_week": 79355.7,
+    "total_outstanding": 537923.23,
+    "total_collected": 706017.25,
+    "received": 706017.25,
+    "this_week": 67920.0,
     "next_30_days": 234984.77,
-    "past_due": 124980.38,
+    "past_due": 46104.8,
     "beyond_12_wks": 0.0
   },
   "projects": [
     {
       "project_id": "PROJ-1656",
       "customer": "Joanne & Frank Marzullo",
-      "stage": "Project Intake",
+      "stage": "Interconnection",
       "owner": "Jenna Stockwell",
       "rep": "Jenna Stockwell",
       "project_manager": "",
       "zoho_record_id": "5264387000100185003",
-      "financing_type": "",
-      "lending_status": "",
-      "lender": "?",
+      "financing_type": "Lease / PPA (inferred)",
+      "lending_status": "LR - NTP",
+      "lender": "LR",
       "contract_total": 50529.6,
       "pct_collected": 0.0,
       "dollars_collected": 0.0,
       "dollars_outstanding": 50529.6,
-      "milestones": [],
-      "next_milestone": "—",
-      "next_milestone_pct": 0.0,
-      "next_dollar": 0.0,
-      "forecast_date": null,
-      "anchor_source": "100% collected",
-      "status": "paid",
-      "flags": [
-        "Lending_Status missing"
+      "milestones": [
+        {
+          "label": "Install package (80%)",
+          "pct": 0.8,
+          "dollars": 40423.68,
+          "forecast_date": "2027-01-26",
+          "anchor_source": "today + 35d (Interconnection(14d) + Permitting(7d) + Procurement & Scheduling(4d) + Active Installation(10d)) + 14d lag",
+          "status": "on_track",
+          "bucket": "Wk 01/25"
+        },
+        {
+          "label": "Activation package (20%)",
+          "pct": 0.2,
+          "dollars": 10105.92,
+          "forecast_date": "2027-02-21",
+          "anchor_source": "today + 61d (Interconnection(14d) + Permitting(7d) + Procurement & Scheduling(4d) + Active Installation(10d) + Inspection(5d) + Witness Test / PTO(21d)) + 14d lag",
+          "status": "on_track",
+          "bucket": "Wk 02/15"
+        }
       ],
-      "bucket": "Paid"
+      "next_milestone": "Install package (80%)",
+      "next_milestone_pct": 0.8,
+      "next_dollar": 40423.68,
+      "forecast_date": "2027-01-26",
+      "anchor_source": "today + 35d (Interconnection(14d) + Permitting(7d) + Procurement & Scheduling(4d) + Active Installation(10d)) + 14d lag",
+      "status": "on_track",
+      "flags": [
+        "Financing_Type inferred from Lending_Status"
+      ],
+      "bucket": "Wk 01/25"
     },
     {
       "project_id": "PROJ-1655",
@@ -139,27 +158,27 @@
       "project_manager": "",
       "zoho_record_id": "5264387000099644005",
       "financing_type": "Cash (inferred)",
-      "lending_status": "Cash - 20PCT deposit invoiced",
+      "lending_status": "Cash - 20PCT deposit paid",
       "lender": "Cash",
       "contract_total": 110592.8,
-      "pct_collected": 0.0,
-      "dollars_collected": 0.0,
-      "dollars_outstanding": 110592.8,
+      "pct_collected": 0.2,
+      "dollars_collected": 22118.56,
+      "dollars_outstanding": 88474.24,
       "milestones": [
         {
           "label": "Deposit (20%)",
           "pct": 0.2,
           "dollars": 22118.56,
-          "forecast_date": "2026-10-19",
-          "anchor_source": "Project_Created_Date (signing)",
-          "status": "past_due",
-          "bucket": "Past-due"
+          "forecast_date": null,
+          "anchor_source": "received",
+          "status": "received",
+          "bucket": "Received"
         },
         {
           "label": "Pre-install (60%)",
           "pct": 0.6,
           "dollars": 66355.68,
-          "forecast_date": "2026-12-24",
+          "forecast_date": "2026-12-26",
           "anchor_source": "today + 25d (Interconnection(14d) + Permitting(7d) + Procurement & Scheduling(4d)) + 0d lag − 7d (pre-install)",
           "status": "on_track",
           "bucket": "Wk 12/21"
@@ -168,22 +187,22 @@
           "label": "Substantial completion (20%)",
           "pct": 0.2,
           "dollars": 22118.56,
-          "forecast_date": "2027-01-10",
+          "forecast_date": "2027-01-12",
           "anchor_source": "today + 35d (Interconnection(14d) + Permitting(7d) + Procurement & Scheduling(4d) + Active Installation(10d)) + 0d lag",
           "status": "on_track",
-          "bucket": "Wk 01/04"
+          "bucket": "Wk 01/11"
         }
       ],
-      "next_milestone": "Deposit (20%)",
-      "next_milestone_pct": 0.2,
-      "next_dollar": 22118.56,
-      "forecast_date": "2026-10-19",
-      "anchor_source": "Project_Created_Date (signing)",
-      "status": "past_due",
+      "next_milestone": "Pre-install (60%)",
+      "next_milestone_pct": 0.6,
+      "next_dollar": 66355.68,
+      "forecast_date": "2026-12-26",
+      "anchor_source": "today + 25d (Interconnection(14d) + Permitting(7d) + Procurement & Scheduling(4d)) + 0d lag − 7d (pre-install)",
+      "status": "on_track",
       "flags": [
         "Financing_Type inferred from Lending_Status"
       ],
-      "bucket": "Past-due"
+      "bucket": "Wk 12/21"
     },
     {
       "project_id": "PROJ-1654",
@@ -194,12 +213,12 @@
       "project_manager": "",
       "zoho_record_id": "5264387000097564001",
       "financing_type": "Cash (inferred)",
-      "lending_status": "Cash - 60PCT invoiced",
+      "lending_status": "Cash - 20PCT final invoiced",
       "lender": "Cash",
       "contract_total": 37884.0,
-      "pct_collected": 0.2,
-      "dollars_collected": 7576.8,
-      "dollars_outstanding": 30307.2,
+      "pct_collected": 0.8,
+      "dollars_collected": 30307.2,
+      "dollars_outstanding": 7576.8,
       "milestones": [
         {
           "label": "Deposit (20%)",
@@ -214,10 +233,10 @@
           "label": "Pre-install (60%)",
           "pct": 0.6,
           "dollars": 22730.4,
-          "forecast_date": "2026-11-12",
-          "anchor_source": "Substantial_Completion − 7d",
-          "status": "past_due",
-          "bucket": "Past-due"
+          "forecast_date": null,
+          "anchor_source": "received",
+          "status": "received",
+          "bucket": "Received"
         },
         {
           "label": "Substantial completion (20%)",
@@ -229,11 +248,11 @@
           "bucket": "Past-due"
         }
       ],
-      "next_milestone": "Pre-install (60%)",
-      "next_milestone_pct": 0.6,
-      "next_dollar": 22730.4,
-      "forecast_date": "2026-11-12",
-      "anchor_source": "Substantial_Completion − 7d",
+      "next_milestone": "Substantial completion (20%)",
+      "next_milestone_pct": 0.2,
+      "next_dollar": 7576.8,
+      "forecast_date": "2026-11-19",
+      "anchor_source": "Substantial_Completion",
       "status": "past_due",
       "flags": [
         "Financing_Type inferred from Lending_Status"
@@ -249,12 +268,12 @@
       "project_manager": "",
       "zoho_record_id": "5264387000097162001",
       "financing_type": "Cash (inferred)",
-      "lending_status": "Cash - 60PCT paid",
+      "lending_status": "Cash - paid in full",
       "lender": "Cash",
       "contract_total": 67842.0,
-      "pct_collected": 0.8,
-      "dollars_collected": 54273.6,
-      "dollars_outstanding": 13568.4,
+      "pct_collected": 1.0,
+      "dollars_collected": 67842.0,
+      "dollars_outstanding": 0.0,
       "milestones": [
         {
           "label": "Deposit (20%)",
@@ -278,22 +297,22 @@
           "label": "Substantial completion (20%)",
           "pct": 0.2,
           "dollars": 13568.4,
-          "forecast_date": "2026-11-12",
-          "anchor_source": "Substantial_Completion",
-          "status": "past_due",
-          "bucket": "Past-due"
+          "forecast_date": null,
+          "anchor_source": "received",
+          "status": "received",
+          "bucket": "Received"
         }
       ],
-      "next_milestone": "Substantial completion (20%)",
-      "next_milestone_pct": 0.2,
-      "next_dollar": 13568.4,
-      "forecast_date": "2026-11-12",
-      "anchor_source": "Substantial_Completion",
-      "status": "past_due",
+      "next_milestone": "—",
+      "next_milestone_pct": 0.0,
+      "next_dollar": 0.0,
+      "forecast_date": null,
+      "anchor_source": "100% collected",
+      "status": "paid",
       "flags": [
         "Financing_Type inferred from Lending_Status"
       ],
-      "bucket": "Past-due"
+      "bucket": "Paid"
     },
     {
       "project_id": "PROJ-1652",
@@ -324,7 +343,7 @@
           "label": "Phase 2 (50%)",
           "pct": 0.5,
           "dollars": 51617.19,
-          "forecast_date": "2026-12-30",
+          "forecast_date": "2027-01-01",
           "anchor_source": "today + 19d (Procurement & Scheduling(4d) + Active Installation(10d) + Inspection(5d)) + 5d lag",
           "status": "on_track",
           "bucket": "Wk 12/28"
@@ -333,7 +352,7 @@
       "next_milestone": "Phase 2 (50%)",
       "next_milestone_pct": 0.5,
       "next_dollar": 51617.19,
-      "forecast_date": "2026-12-30",
+      "forecast_date": "2027-01-01",
       "anchor_source": "today + 19d (Procurement & Scheduling(4d) + Active Installation(10d) + Inspection(5d)) + 5d lag",
       "status": "on_track",
       "flags": [
@@ -425,31 +444,31 @@
           "label": "Pre-install (60%)",
           "pct": 0.6,
           "dollars": 50911.2,
-          "forecast_date": "2026-12-03",
+          "forecast_date": "2026-12-05",
           "anchor_source": "today + 4d (Procurement & Scheduling(4d)) + 0d lag − 7d (pre-install)",
           "status": "on_track",
-          "bucket": "Wk 11/30"
+          "bucket": "Wk 12/07"
         },
         {
           "label": "Substantial completion (20%)",
           "pct": 0.2,
           "dollars": 16970.4,
-          "forecast_date": "2026-12-20",
+          "forecast_date": "2026-12-22",
           "anchor_source": "today + 14d (Procurement & Scheduling(4d) + Active Installation(10d)) + 0d lag",
           "status": "on_track",
-          "bucket": "Wk 12/14"
+          "bucket": "Wk 12/21"
         }
       ],
       "next_milestone": "Pre-install (60%)",
       "next_milestone_pct": 0.6,
       "next_dollar": 50911.2,
-      "forecast_date": "2026-12-03",
+      "forecast_date": "2026-12-05",
       "anchor_source": "today + 4d (Procurement & Scheduling(4d)) + 0d lag − 7d (pre-install)",
       "status": "on_track",
       "flags": [
         "Financing_Type inferred from Lending_Status"
       ],
-      "bucket": "Wk 11/30"
+      "bucket": "Wk 12/07"
     },
     {
       "project_id": "PROJ-1646",
@@ -487,12 +506,12 @@
       "project_manager": "",
       "zoho_record_id": "5264387000089834001",
       "financing_type": "Cash (inferred)",
-      "lending_status": "Cash - 60PCT paid",
+      "lending_status": "Cash - paid in full",
       "lender": "Cash",
       "contract_total": 54883.6,
-      "pct_collected": 0.8,
-      "dollars_collected": 43906.88,
-      "dollars_outstanding": 10976.72,
+      "pct_collected": 1.0,
+      "dollars_collected": 54883.6,
+      "dollars_outstanding": 0.0,
       "milestones": [
         {
           "label": "Deposit (20%)",
@@ -516,22 +535,22 @@
           "label": "Substantial completion (20%)",
           "pct": 0.2,
           "dollars": 10976.72,
-          "forecast_date": "2026-11-02",
-          "anchor_source": "Substantial_Completion",
-          "status": "past_due",
-          "bucket": "Past-due"
+          "forecast_date": null,
+          "anchor_source": "received",
+          "status": "received",
+          "bucket": "Received"
         }
       ],
-      "next_milestone": "Substantial completion (20%)",
-      "next_milestone_pct": 0.2,
-      "next_dollar": 10976.72,
-      "forecast_date": "2026-11-02",
-      "anchor_source": "Substantial_Completion",
-      "status": "past_due",
+      "next_milestone": "—",
+      "next_milestone_pct": 0.0,
+      "next_dollar": 0.0,
+      "forecast_date": null,
+      "anchor_source": "100% collected",
+      "status": "paid",
       "flags": [
         "Financing_Type inferred from Lending_Status"
       ],
-      "bucket": "Past-due"
+      "bucket": "Paid"
     },
     {
       "project_id": "PROJ-1642",
@@ -542,51 +561,51 @@
       "project_manager": "",
       "zoho_record_id": "5264387000088383005",
       "financing_type": "Cash (inferred)",
-      "lending_status": "Cash - 20PCT deposit invoiced",
+      "lending_status": "Cash - 20PCT final invoiced",
       "lender": "Cash",
       "contract_total": 47407.49999999999,
-      "pct_collected": 0.0,
-      "dollars_collected": 0.0,
-      "dollars_outstanding": 47407.5,
+      "pct_collected": 0.8,
+      "dollars_collected": 37926.0,
+      "dollars_outstanding": 9481.5,
       "milestones": [
         {
           "label": "Deposit (20%)",
           "pct": 0.2,
           "dollars": 9481.5,
-          "forecast_date": "2026-05-29",
-          "anchor_source": "Project_Created_Date (signing)",
-          "status": "past_due",
-          "bucket": "Past-due"
+          "forecast_date": null,
+          "anchor_source": "received",
+          "status": "received",
+          "bucket": "Received"
         },
         {
           "label": "Pre-install (60%)",
           "pct": 0.6,
           "dollars": 28444.5,
-          "forecast_date": "2026-12-03",
-          "anchor_source": "today + 4d (Procurement & Scheduling(4d)) + 0d lag − 7d (pre-install)",
-          "status": "on_track",
-          "bucket": "Wk 11/30"
+          "forecast_date": null,
+          "anchor_source": "received",
+          "status": "received",
+          "bucket": "Received"
         },
         {
           "label": "Substantial completion (20%)",
           "pct": 0.2,
           "dollars": 9481.5,
-          "forecast_date": "2026-12-20",
+          "forecast_date": "2026-12-22",
           "anchor_source": "today + 14d (Procurement & Scheduling(4d) + Active Installation(10d)) + 0d lag",
           "status": "on_track",
-          "bucket": "Wk 12/14"
+          "bucket": "Wk 12/21"
         }
       ],
-      "next_milestone": "Deposit (20%)",
+      "next_milestone": "Substantial completion (20%)",
       "next_milestone_pct": 0.2,
       "next_dollar": 9481.5,
-      "forecast_date": "2026-05-29",
-      "anchor_source": "Project_Created_Date (signing)",
-      "status": "past_due",
+      "forecast_date": "2026-12-22",
+      "anchor_source": "today + 14d (Procurement & Scheduling(4d) + Active Installation(10d)) + 0d lag",
+      "status": "on_track",
       "flags": [
         "Financing_Type inferred from Lending_Status"
       ],
-      "bucket": "Past-due"
+      "bucket": "Wk 12/21"
     },
     {
       "project_id": "PROJ-1639",
@@ -608,16 +627,16 @@
           "label": "Install package (80%)",
           "pct": 0.8,
           "dollars": 32518.32,
-          "forecast_date": "2027-01-24",
+          "forecast_date": "2027-01-26",
           "anchor_source": "today + 35d (Interconnection(14d) + Permitting(7d) + Procurement & Scheduling(4d) + Active Installation(10d)) + 14d lag",
           "status": "on_track",
-          "bucket": "Wk 01/18"
+          "bucket": "Wk 01/25"
         },
         {
           "label": "Activation package (20%)",
           "pct": 0.2,
           "dollars": 8129.58,
-          "forecast_date": "2027-02-19",
+          "forecast_date": "2027-02-21",
           "anchor_source": "today + 61d (Interconnection(14d) + Permitting(7d) + Procurement & Scheduling(4d) + Active Installation(10d) + Inspection(5d) + Witness Test / PTO(21d)) + 14d lag",
           "status": "on_track",
           "bucket": "Wk 02/15"
@@ -626,13 +645,13 @@
       "next_milestone": "Install package (80%)",
       "next_milestone_pct": 0.8,
       "next_dollar": 32518.32,
-      "forecast_date": "2027-01-24",
+      "forecast_date": "2027-01-26",
       "anchor_source": "today + 35d (Interconnection(14d) + Permitting(7d) + Procurement & Scheduling(4d) + Active Installation(10d)) + 14d lag",
       "status": "on_track",
       "flags": [
         "Financing_Type inferred from Lending_Status"
       ],
-      "bucket": "Wk 01/18"
+      "bucket": "Wk 01/25"
     },
     {
       "project_id": "PROJ-1637",
@@ -663,7 +682,7 @@
           "label": "Activation package (20%)",
           "pct": 0.2,
           "dollars": 9632.0,
-          "forecast_date": "2027-01-15",
+          "forecast_date": "2027-01-17",
           "anchor_source": "today + 26d (Inspection(5d) + Witness Test / PTO(21d)) + 14d lag",
           "status": "on_track",
           "bucket": "Wk 01/11"
@@ -683,7 +702,7 @@
     {
       "project_id": "PROJ-1635",
       "customer": "Mohammed Noor | 54",
-      "stage": "Active Installation",
+      "stage": "Inspection",
       "owner": "Walter Carmona",
       "rep": "Walter Carmona",
       "project_manager": "",
@@ -700,32 +719,32 @@
           "label": "Install package (80%)",
           "pct": 0.8,
           "dollars": 0.0,
-          "forecast_date": "2026-12-30",
-          "anchor_source": "today + 10d (Active Installation(10d)) + 14d lag",
-          "status": "on_track",
-          "bucket": "Wk 12/28"
+          "forecast_date": "2026-11-26",
+          "anchor_source": "Substantial_Completion + 14d",
+          "status": "past_due",
+          "bucket": "Past-due"
         },
         {
           "label": "Activation package (20%)",
           "pct": 0.2,
           "dollars": 0.0,
-          "forecast_date": "2027-01-25",
-          "anchor_source": "today + 36d (Active Installation(10d) + Inspection(5d) + Witness Test / PTO(21d)) + 14d lag",
+          "forecast_date": "2027-01-17",
+          "anchor_source": "today + 26d (Inspection(5d) + Witness Test / PTO(21d)) + 14d lag",
           "status": "on_track",
-          "bucket": "Wk 01/25"
+          "bucket": "Wk 01/11"
         }
       ],
       "next_milestone": "Install package (80%)",
       "next_milestone_pct": 0.8,
       "next_dollar": 0.0,
-      "forecast_date": "2026-12-30",
-      "anchor_source": "today + 10d (Active Installation(10d)) + 14d lag",
-      "status": "on_track",
+      "forecast_date": "2026-11-26",
+      "anchor_source": "Substantial_Completion + 14d",
+      "status": "past_due",
       "flags": [
         "Contract_Total missing or zero",
         "Financing_Type inferred from Lending_Status"
       ],
-      "bucket": "Wk 12/28"
+      "bucket": "Past-due"
     },
     {
       "project_id": "PROJ-1621",
@@ -756,22 +775,22 @@
           "label": "Activation package (20%)",
           "pct": 0.2,
           "dollars": 0.0,
-          "forecast_date": "2027-01-10",
+          "forecast_date": "2027-01-12",
           "anchor_source": "today + 21d (Witness Test / PTO(21d)) + 14d lag",
           "status": "on_track",
-          "bucket": "Wk 01/04"
+          "bucket": "Wk 01/11"
         }
       ],
       "next_milestone": "Activation package (20%)",
       "next_milestone_pct": 0.2,
       "next_dollar": 0.0,
-      "forecast_date": "2027-01-10",
+      "forecast_date": "2027-01-12",
       "anchor_source": "today + 21d (Witness Test / PTO(21d)) + 14d lag",
       "status": "on_track",
       "flags": [
         "Contract_Total missing or zero"
       ],
-      "bucket": "Wk 01/04"
+      "bucket": "Wk 01/11"
     },
     {
       "project_id": "PROJ-1624",
@@ -793,16 +812,16 @@
           "label": "Install package (80%)",
           "pct": 0.8,
           "dollars": 0.0,
-          "forecast_date": "2027-01-10",
+          "forecast_date": "2027-01-12",
           "anchor_source": "today + 21d (Permitting(7d) + Procurement & Scheduling(4d) + Active Installation(10d)) + 14d lag",
           "status": "on_track",
-          "bucket": "Wk 01/04"
+          "bucket": "Wk 01/11"
         },
         {
           "label": "Activation package (20%)",
           "pct": 0.2,
           "dollars": 0.0,
-          "forecast_date": "2027-02-05",
+          "forecast_date": "2027-02-07",
           "anchor_source": "today + 47d (Permitting(7d) + Procurement & Scheduling(4d) + Active Installation(10d) + Inspection(5d) + Witness Test / PTO(21d)) + 14d lag",
           "status": "on_track",
           "bucket": "Wk 02/01"
@@ -811,13 +830,13 @@
       "next_milestone": "Install package (80%)",
       "next_milestone_pct": 0.8,
       "next_dollar": 0.0,
-      "forecast_date": "2027-01-10",
+      "forecast_date": "2027-01-12",
       "anchor_source": "today + 21d (Permitting(7d) + Procurement & Scheduling(4d) + Active Installation(10d)) + 14d lag",
       "status": "on_track",
       "flags": [
         "Contract_Total missing or zero"
       ],
-      "bucket": "Wk 01/04"
+      "bucket": "Wk 01/11"
     },
     {
       "project_id": "PROJ-1623",
@@ -828,10 +847,10 @@
       "project_manager": "",
       "zoho_record_id": "5264387000086180065",
       "financing_type": "Lease / PPA",
-      "lending_status": "LR - NTP",
+      "lending_status": "LR - Install Package Paid",
       "lender": "LR",
       "contract_total": 0.0,
-      "pct_collected": 0.0,
+      "pct_collected": 0.8,
       "dollars_collected": 0.0,
       "dollars_outstanding": 0.0,
       "milestones": [
@@ -839,31 +858,31 @@
           "label": "Install package (80%)",
           "pct": 0.8,
           "dollars": 0.0,
-          "forecast_date": "2026-10-28",
-          "anchor_source": "Substantial_Completion + 14d",
-          "status": "past_due",
-          "bucket": "Past-due"
+          "forecast_date": null,
+          "anchor_source": "received",
+          "status": "received",
+          "bucket": "Received"
         },
         {
           "label": "Activation package (20%)",
           "pct": 0.2,
           "dollars": 0.0,
-          "forecast_date": "2027-01-10",
+          "forecast_date": "2027-01-12",
           "anchor_source": "today + 21d (Witness Test / PTO(21d)) + 14d lag",
           "status": "on_track",
-          "bucket": "Wk 01/04"
+          "bucket": "Wk 01/11"
         }
       ],
-      "next_milestone": "Install package (80%)",
-      "next_milestone_pct": 0.8,
+      "next_milestone": "Activation package (20%)",
+      "next_milestone_pct": 0.2,
       "next_dollar": 0.0,
-      "forecast_date": "2026-10-28",
-      "anchor_source": "Substantial_Completion + 14d",
-      "status": "past_due",
+      "forecast_date": "2027-01-12",
+      "anchor_source": "today + 21d (Witness Test / PTO(21d)) + 14d lag",
+      "status": "on_track",
       "flags": [
         "Contract_Total missing or zero"
       ],
-      "bucket": "Past-due"
+      "bucket": "Wk 01/11"
     },
     {
       "project_id": "PROJ-1615",
@@ -885,7 +904,7 @@
           "label": "Install package (80%)",
           "pct": 0.8,
           "dollars": 0.0,
-          "forecast_date": "2026-12-30",
+          "forecast_date": "2027-01-01",
           "anchor_source": "today + 10d (Active Installation(10d)) + 14d lag",
           "status": "on_track",
           "bucket": "Wk 12/28"
@@ -894,7 +913,7 @@
           "label": "Activation package (20%)",
           "pct": 0.2,
           "dollars": 0.0,
-          "forecast_date": "2027-01-25",
+          "forecast_date": "2027-01-27",
           "anchor_source": "today + 36d (Active Installation(10d) + Inspection(5d) + Witness Test / PTO(21d)) + 14d lag",
           "status": "on_track",
           "bucket": "Wk 01/25"
@@ -903,7 +922,7 @@
       "next_milestone": "Install package (80%)",
       "next_milestone_pct": 0.8,
       "next_dollar": 0.0,
-      "forecast_date": "2026-12-30",
+      "forecast_date": "2027-01-01",
       "anchor_source": "today + 10d (Active Installation(10d)) + 14d lag",
       "status": "on_track",
       "flags": [
@@ -1108,22 +1127,22 @@
           "label": "Substantial completion (20%)",
           "pct": 0.2,
           "dollars": 28323.2,
-          "forecast_date": "2027-01-10",
+          "forecast_date": "2027-01-12",
           "anchor_source": "today + 35d (Interconnection(14d) + Permitting(7d) + Procurement & Scheduling(4d) + Active Installation(10d)) + 0d lag",
           "status": "on_track",
-          "bucket": "Wk 01/04"
+          "bucket": "Wk 01/11"
         }
       ],
       "next_milestone": "Substantial completion (20%)",
       "next_milestone_pct": 0.2,
       "next_dollar": 28323.2,
-      "forecast_date": "2027-01-10",
+      "forecast_date": "2027-01-12",
       "anchor_source": "today + 35d (Interconnection(14d) + Permitting(7d) + Procurement & Scheduling(4d) + Active Installation(10d)) + 0d lag",
       "status": "on_track",
       "flags": [
         "Financing_Type inferred from Lending_Status"
       ],
-      "bucket": "Wk 01/04"
+      "bucket": "Wk 01/11"
     },
     {
       "project_id": "PROJ-1378",
@@ -1154,7 +1173,7 @@
           "label": "Pre-install (60%)",
           "pct": 0.6,
           "dollars": 67920.0,
-          "forecast_date": "2026-12-10",
+          "forecast_date": "2026-12-12",
           "anchor_source": "today + 11d (Permitting(7d) + Procurement & Scheduling(4d)) + 0d lag − 7d (pre-install)",
           "status": "on_track",
           "bucket": "Wk 12/07"
@@ -1163,16 +1182,16 @@
           "label": "Substantial completion (20%)",
           "pct": 0.2,
           "dollars": 22640.0,
-          "forecast_date": "2026-12-27",
+          "forecast_date": "2026-12-29",
           "anchor_source": "today + 21d (Permitting(7d) + Procurement & Scheduling(4d) + Active Installation(10d)) + 0d lag",
           "status": "on_track",
-          "bucket": "Wk 12/21"
+          "bucket": "Wk 12/28"
         }
       ],
       "next_milestone": "Pre-install (60%)",
       "next_milestone_pct": 0.6,
       "next_dollar": 67920.0,
-      "forecast_date": "2026-12-10",
+      "forecast_date": "2026-12-12",
       "anchor_source": "today + 11d (Permitting(7d) + Procurement & Scheduling(4d)) + 0d lag − 7d (pre-install)",
       "status": "on_track",
       "flags": [],

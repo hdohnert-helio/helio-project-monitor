@@ -1,93 +1,93 @@
 {
-  "generated_at": "2026-12-06T19:07:18.370243Z",
-  "today": "2026-12-06",
+  "generated_at": "2026-12-08T00:24:12.632261Z",
+  "today": "2026-12-08",
   "weeks": [
     {
       "index": 0,
-      "start": "2026-11-30",
-      "end": "2026-12-06",
-      "label": "Wk 11/30"
-    },
-    {
-      "index": 1,
       "start": "2026-12-07",
       "end": "2026-12-13",
       "label": "Wk 12/07"
     },
     {
-      "index": 2,
+      "index": 1,
       "start": "2026-12-14",
       "end": "2026-12-20",
       "label": "Wk 12/14"
     },
     {
-      "index": 3,
+      "index": 2,
       "start": "2026-12-21",
       "end": "2026-12-27",
       "label": "Wk 12/21"
     },
     {
-      "index": 4,
+      "index": 3,
       "start": "2026-12-28",
       "end": "2027-01-03",
       "label": "Wk 12/28"
     },
     {
-      "index": 5,
+      "index": 4,
       "start": "2027-01-04",
       "end": "2027-01-10",
       "label": "Wk 01/04"
     },
     {
-      "index": 6,
+      "index": 5,
       "start": "2027-01-11",
       "end": "2027-01-17",
       "label": "Wk 01/11"
     },
     {
-      "index": 7,
+      "index": 6,
       "start": "2027-01-18",
       "end": "2027-01-24",
       "label": "Wk 01/18"
     },
     {
-      "index": 8,
+      "index": 7,
       "start": "2027-01-25",
       "end": "2027-01-31",
       "label": "Wk 01/25"
     },
     {
-      "index": 9,
+      "index": 8,
       "start": "2027-02-01",
       "end": "2027-02-07",
       "label": "Wk 02/01"
     },
     {
-      "index": 10,
+      "index": 9,
       "start": "2027-02-08",
       "end": "2027-02-14",
       "label": "Wk 02/08"
     },
     {
-      "index": 11,
+      "index": 10,
       "start": "2027-02-15",
       "end": "2027-02-21",
       "label": "Wk 02/15"
+    },
+    {
+      "index": 11,
+      "start": "2027-02-22",
+      "end": "2027-02-28",
+      "label": "Wk 02/22"
     }
   ],
   "weekly_totals": {
-    "Wk 11/30": 0.0,
     "Wk 12/07": 0.0,
     "Wk 12/14": 0.0,
     "Wk 12/21": 0.0,
     "Wk 12/28": 0.0,
     "Wk 01/04": 0.0,
     "Wk 01/11": 9632.0,
-    "Wk 01/18": 32518.32,
-    "Wk 01/25": 0.0,
+    "Wk 01/18": 0.0,
+    "Wk 01/25": 32518.32,
     "Wk 02/01": 0.0,
     "Wk 02/08": 0.0,
     "Wk 02/15": 8129.58,
+    "Wk 02/22": 0.0,
     "Past-due": 38528.0,
     "Beyond 12 wks": 0.0
   },
@@ -121,16 +121,16 @@
           "label": "Install package (80%)",
           "pct": 0.8,
           "dollars": 32518.32,
-          "forecast_date": "2027-01-24",
+          "forecast_date": "2027-01-26",
           "anchor_source": "today + 35d (Interconnection(14d) + Permitting(7d) + Procurement & Scheduling(4d) + Active Installation(10d)) + 14d lag",
           "status": "on_track",
-          "bucket": "Wk 01/18"
+          "bucket": "Wk 01/25"
         },
         {
           "label": "Activation package (20%)",
           "pct": 0.2,
           "dollars": 8129.58,
-          "forecast_date": "2027-02-19",
+          "forecast_date": "2027-02-21",
           "anchor_source": "today + 61d (Interconnection(14d) + Permitting(7d) + Procurement & Scheduling(4d) + Active Installation(10d) + Inspection(5d) + Witness Test / PTO(21d)) + 14d lag",
           "status": "on_track",
           "bucket": "Wk 02/15"
@@ -139,13 +139,13 @@
       "next_milestone": "Install package (80%)",
       "next_milestone_pct": 0.8,
       "next_dollar": 32518.32,
-      "forecast_date": "2027-01-24",
+      "forecast_date": "2027-01-26",
       "anchor_source": "today + 35d (Interconnection(14d) + Permitting(7d) + Procurement & Scheduling(4d) + Active Installation(10d)) + 14d lag",
       "status": "on_track",
       "flags": [
         "Financing_Type inferred from Lending_Status"
       ],
-      "bucket": "Wk 01/18"
+      "bucket": "Wk 01/25"
     },
     {
       "project_id": "PROJ-1637",
@@ -176,7 +176,7 @@
           "label": "Activation package (20%)",
           "pct": 0.2,
           "dollars": 9632.0,
-          "forecast_date": "2027-01-15",
+          "forecast_date": "2027-01-17",
           "anchor_source": "today + 26d (Inspection(5d) + Witness Test / PTO(21d)) + 14d lag",
           "status": "on_track",
           "bucket": "Wk 01/11"
@@ -196,7 +196,7 @@
     {
       "project_id": "PROJ-1635",
       "customer": "Mohammed Noor | 54",
-      "stage": "Active Installation",
+      "stage": "Inspection",
       "owner": "Walter Carmona",
       "rep": "Walter Carmona",
       "project_manager": "",
@@ -213,32 +213,32 @@
           "label": "Install package (80%)",
           "pct": 0.8,
           "dollars": 0.0,
-          "forecast_date": "2026-12-30",
-          "anchor_source": "today + 10d (Active Installation(10d)) + 14d lag",
-          "status": "on_track",
-          "bucket": "Wk 12/28"
+          "forecast_date": "2026-11-26",
+          "anchor_source": "Substantial_Completion + 14d",
+          "status": "past_due",
+          "bucket": "Past-due"
         },
         {
           "label": "Activation package (20%)",
           "pct": 0.2,
           "dollars": 0.0,
-          "forecast_date": "2027-01-25",
-          "anchor_source": "today + 36d (Active Installation(10d) + Inspection(5d) + Witness Test / PTO(21d)) + 14d lag",
+          "forecast_date": "2027-01-17",
+          "anchor_source": "today + 26d (Inspection(5d) + Witness Test / PTO(21d)) + 14d lag",
           "status": "on_track",
-          "bucket": "Wk 01/25"
+          "bucket": "Wk 01/11"
         }
       ],
       "next_milestone": "Install package (80%)",
       "next_milestone_pct": 0.8,
       "next_dollar": 0.0,
-      "forecast_date": "2026-12-30",
-      "anchor_source": "today + 10d (Active Installation(10d)) + 14d lag",
-      "status": "on_track",
+      "forecast_date": "2026-11-26",
+      "anchor_source": "Substantial_Completion + 14d",
+      "status": "past_due",
       "flags": [
         "Contract_Total missing or zero",
         "Financing_Type inferred from Lending_Status"
       ],
-      "bucket": "Wk 12/28"
+      "bucket": "Past-due"
     },
     {
       "project_id": "PROJ-1621",
@@ -269,22 +269,22 @@
           "label": "Activation package (20%)",
           "pct": 0.2,
           "dollars": 0.0,
-          "forecast_date": "2027-01-10",
+          "forecast_date": "2027-01-12",
           "anchor_source": "today + 21d (Witness Test / PTO(21d)) + 14d lag",
           "status": "on_track",
-          "bucket": "Wk 01/04"
+          "bucket": "Wk 01/11"
         }
       ],
       "next_milestone": "Activation package (20%)",
       "next_milestone_pct": 0.2,
       "next_dollar": 0.0,
-      "forecast_date": "2027-01-10",
+      "forecast_date": "2027-01-12",
       "anchor_source": "today + 21d (Witness Test / PTO(21d)) + 14d lag",
       "status": "on_track",
       "flags": [
         "Contract_Total missing or zero"
       ],
-      "bucket": "Wk 01/04"
+      "bucket": "Wk 01/11"
     },
     {
       "project_id": "PROJ-1624",
@@ -306,16 +306,16 @@
           "label": "Install package (80%)",
           "pct": 0.8,
           "dollars": 0.0,
-          "forecast_date": "2027-01-10",
+          "forecast_date": "2027-01-12",
           "anchor_source": "today + 21d (Permitting(7d) + Procurement & Scheduling(4d) + Active Installation(10d)) + 14d lag",
           "status": "on_track",
-          "bucket": "Wk 01/04"
+          "bucket": "Wk 01/11"
         },
         {
           "label": "Activation package (20%)",
           "pct": 0.2,
           "dollars": 0.0,
-          "forecast_date": "2027-02-05",
+          "forecast_date": "2027-02-07",
           "anchor_source": "today + 47d (Permitting(7d) + Procurement & Scheduling(4d) + Active Installation(10d) + Inspection(5d) + Witness Test / PTO(21d)) + 14d lag",
           "status": "on_track",
           "bucket": "Wk 02/01"
@@ -324,13 +324,13 @@
       "next_milestone": "Install package (80%)",
       "next_milestone_pct": 0.8,
       "next_dollar": 0.0,
-      "forecast_date": "2027-01-10",
+      "forecast_date": "2027-01-12",
       "anchor_source": "today + 21d (Permitting(7d) + Procurement & Scheduling(4d) + Active Installation(10d)) + 14d lag",
       "status": "on_track",
       "flags": [
         "Contract_Total missing or zero"
       ],
-      "bucket": "Wk 01/04"
+      "bucket": "Wk 01/11"
     },
     {
       "project_id": "PROJ-1623",
@@ -341,10 +341,10 @@
       "project_manager": "",
       "zoho_record_id": "5264387000086180065",
       "financing_type": "Lease / PPA",
-      "lending_status": "LR - NTP",
+      "lending_status": "LR - Install Package Paid",
       "lender": "LR",
       "contract_total": 0.0,
-      "pct_collected": 0.0,
+      "pct_collected": 0.8,
       "dollars_collected": 0.0,
       "dollars_outstanding": 0.0,
       "milestones": [
@@ -352,31 +352,31 @@
           "label": "Install package (80%)",
           "pct": 0.8,
           "dollars": 0.0,
-          "forecast_date": "2026-10-28",
-          "anchor_source": "Substantial_Completion + 14d",
-          "status": "past_due",
-          "bucket": "Past-due"
+          "forecast_date": null,
+          "anchor_source": "received",
+          "status": "received",
+          "bucket": "Received"
         },
         {
           "label": "Activation package (20%)",
           "pct": 0.2,
           "dollars": 0.0,
-          "forecast_date": "2027-01-10",
+          "forecast_date": "2027-01-12",
           "anchor_source": "today + 21d (Witness Test / PTO(21d)) + 14d lag",
           "status": "on_track",
-          "bucket": "Wk 01/04"
+          "bucket": "Wk 01/11"
         }
       ],
-      "next_milestone": "Install package (80%)",
-      "next_milestone_pct": 0.8,
+      "next_milestone": "Activation package (20%)",
+      "next_milestone_pct": 0.2,
       "next_dollar": 0.0,
-      "forecast_date": "2026-10-28",
-      "anchor_source": "Substantial_Completion + 14d",
-      "status": "past_due",
+      "forecast_date": "2027-01-12",
+      "anchor_source": "today + 21d (Witness Test / PTO(21d)) + 14d lag",
+      "status": "on_track",
       "flags": [
         "Contract_Total missing or zero"
       ],
-      "bucket": "Past-due"
+      "bucket": "Wk 01/11"
     },
     {
       "project_id": "PROJ-1615",
@@ -398,7 +398,7 @@
           "label": "Install package (80%)",
           "pct": 0.8,
           "dollars": 0.0,
-          "forecast_date": "2026-12-30",
+          "forecast_date": "2027-01-01",
           "anchor_source": "today + 10d (Active Installation(10d)) + 14d lag",
           "status": "on_track",
           "bucket": "Wk 12/28"
@@ -407,7 +407,7 @@
           "label": "Activation package (20%)",
           "pct": 0.2,
           "dollars": 0.0,
-          "forecast_date": "2027-01-25",
+          "forecast_date": "2027-01-27",
           "anchor_source": "today + 36d (Active Installation(10d) + Inspection(5d) + Witness Test / PTO(21d)) + 14d lag",
           "status": "on_track",
           "bucket": "Wk 01/25"
@@ -416,7 +416,7 @@
       "next_milestone": "Install package (80%)",
       "next_milestone_pct": 0.8,
       "next_dollar": 0.0,
-      "forecast_date": "2026-12-30",
+      "forecast_date": "2027-01-01",
       "anchor_source": "today + 10d (Active Installation(10d)) + 14d lag",
       "status": "on_track",
       "flags": [

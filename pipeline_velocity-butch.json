@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T19:07:18.370243Z",
+  "generated_at": "2026-12-08T00:24:12.632261Z",
   "cutoff": "2026-04-16T00:00:00-04:00",
   "project_count": 26,
   "transitions": [
@@ -15,9 +15,9 @@
       "label": "Sold to Install Complete",
       "from": "__creation__",
       "to": "Inspection",
-      "sample_count": 15,
-      "median_days": 80.34588919828703,
-      "p75_days": 98.6548267403588
+      "sample_count": 16,
+      "median_days": 81.22585667332754,
+      "p75_days": 105.2455408299161
     },
     {
       "label": "Install Complete to Energized",
@@ -96,7 +96,7 @@
     {
       "stage": "Active Installation",
       "sample_count": 14,
-      "open_count": 2,
+      "open_count": 1,
       "median_days": 7.655135625312499,
       "p75_days": 17.14598350065104
     },
@@ -104,7 +104,7 @@
       "stage": "Inspection",
       "sample_count": 20,
       "open_count": 1,
-      "median_days": 16.500713392783563,
+      "median_days": 17.110749631313656,
       "p75_days": 27.886980323640046
     },
     {
@@ -117,7 +117,7 @@
     {
       "stage": "Energized",
       "sample_count": 13,
-      "open_count": 1,
+      "open_count": 0,
       "median_days": 60.91026369758102,
       "p75_days": 80.29669385978009
     }
