@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T02:38:47.798891Z",
+  "generated_at": "2026-12-14T02:22:42.505949Z",
   "cutoff": "2026-04-16T00:00:00-04:00",
   "project_count": 44,
   "transitions": [
@@ -104,14 +104,14 @@
       "stage": "Inspection",
       "sample_count": 38,
       "open_count": 5,
-      "median_days": 18.722148887980325,
+      "median_days": 18.76557669638889,
       "p75_days": 27.99771411673033
     },
     {
       "stage": "Witness Test / PTO",
       "sample_count": 30,
       "open_count": 6,
-      "median_days": 31.693880098420138,
+      "median_days": 32.1882939124132,
       "p75_days": 51.73286460605324
     },
     {
