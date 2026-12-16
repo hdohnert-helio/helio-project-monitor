@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T08:25:03.983312Z",
+  "generated_at": "2026-12-16T04:58:29.269217Z",
   "cutoff": "2026-04-16T00:00:00-04:00",
   "project_count": 7,
   "transitions": [
@@ -23,17 +23,17 @@
       "label": "Install Complete to Energized",
       "from": "Inspection",
       "to": "Energized",
-      "sample_count": 5,
-      "median_days": 20.06231663353009,
-      "p75_days": 40.137015162581015
+      "sample_count": 6,
+      "median_days": 30.099665898055555,
+      "p75_days": 47.00204235889178
     },
     {
       "label": "Sold to Energized",
       "from": "__creation__",
       "to": "Energized",
-      "sample_count": 3,
-      "median_days": 106.75382356760417,
-      "p75_days": 112.17534897228589
+      "sample_count": 4,
+      "median_days": 109.3972200547338,
+      "p75_days": 113.42968100063946
     }
   ],
   "dwell_per_stage": [
@@ -91,7 +91,7 @@
       "sample_count": 10,
       "open_count": 2,
       "median_days": 17.735636833061342,
-      "p75_days": 51.942188568023724
+      "p75_days": 52.58459556372685
     },
     {
       "stage": "Active Installation",
@@ -110,9 +110,9 @@
     {
       "stage": "Witness Test / PTO",
       "sample_count": 4,
-      "open_count": 1,
-      "median_days": 34.85799664148148,
-      "p75_days": 42.78918971128472
+      "open_count": 0,
+      "median_days": 35.28626797195023,
+      "p75_days": 43.011634187803814
     },
     {
       "stage": "Energized",
