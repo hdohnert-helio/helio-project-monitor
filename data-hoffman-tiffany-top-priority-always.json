@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-16T20:12:21.492301Z",
-  "generated_at_label": "Wed Dec 16, 2026 · 3:12 PM ET",
+  "generated_at": "2026-12-17T17:08:39.562274Z",
+  "generated_at_label": "Thu Dec 17, 2026 · 12:08 PM ET",
   "canvas_id": "5264387000040853100",
   "project_count": 6,
   "projects": [
@@ -9,7 +9,7 @@
       "customer": "Lauren Cohen",
       "stage": "Inspection",
       "stage_entered_at": "2026-11-23T11:20:00-05:00",
-      "days_in_stage": 23,
+      "days_in_stage": 24,
       "rep": "Doug Hoffman",
       "owner": "Tiffany Vilayphonh",
       "project_manager": "",
@@ -89,7 +89,7 @@
       "customer": "Ronald Muriel",
       "stage": "Procurement & Scheduling",
       "stage_entered_at": "2026-08-31T10:22:00-04:00",
-      "days_in_stage": 107,
+      "days_in_stage": 108,
       "rep": "Doug Hoffman",
       "owner": "Tiffany Vilayphonh",
       "project_manager": "",

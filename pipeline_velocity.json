@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T20:12:21.492301Z",
+  "generated_at": "2026-12-17T17:08:39.562274Z",
   "cutoff": "2026-04-16T00:00:00-04:00",
   "project_count": 44,
   "transitions": [
@@ -76,7 +76,7 @@
       "stage": "Interconnection",
       "sample_count": 58,
       "open_count": 4,
-      "median_days": 15.894739562407409,
+      "median_days": 16.33095524512153,
       "p75_days": 29.977134835257523
     },
     {
@@ -105,13 +105,13 @@
       "sample_count": 38,
       "open_count": 5,
       "median_days": 18.76557669638889,
-      "p75_days": 28.049239034212967
+      "p75_days": 28.910144462453705
     },
     {
       "stage": "Witness Test / PTO",
       "sample_count": 30,
       "open_count": 5,
-      "median_days": 33.559700083431714,
+      "median_days": 33.59308431429977,
       "p75_days": 51.73286460605324
     },
     {

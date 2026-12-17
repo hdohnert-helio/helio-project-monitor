@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-16T20:12:21.492301Z",
-  "generated_at_label": "Wed Dec 16, 2026 · 3:12 PM ET",
+  "generated_at": "2026-12-17T17:08:39.562274Z",
+  "generated_at_label": "Thu Dec 17, 2026 · 12:08 PM ET",
   "canvas_id": "5264387000040853100",
   "project_count": 32,
   "projects": [
@@ -288,7 +288,7 @@
       "customer": "Lauren Cohen",
       "stage": "Inspection",
       "stage_entered_at": "2026-11-23T11:20:00-05:00",
-      "days_in_stage": 23,
+      "days_in_stage": 24,
       "rep": "Doug Hoffman",
       "owner": "Tiffany Vilayphonh",
       "project_manager": "",
@@ -308,7 +308,7 @@
       "customer": "Leslie Roach",
       "stage": "Inspection",
       "stage_entered_at": "2026-11-18T12:03:00-05:00",
-      "days_in_stage": 28,
+      "days_in_stage": 29,
       "rep": "Frederick Stevens",
       "owner": "Fred Stevens",
       "project_manager": "",
@@ -328,7 +328,7 @@
       "customer": "Garry Thibodeau",
       "stage": "Procurement & Scheduling",
       "stage_entered_at": "2026-10-19T10:35:00-04:00",
-      "days_in_stage": 58,
+      "days_in_stage": 59,
       "rep": "Frederick Stevens",
       "owner": "Fred Stevens",
       "project_manager": "",
@@ -408,7 +408,7 @@
       "customer": "Kevin Gill",
       "stage": "Witness Test / PTO",
       "stage_entered_at": "2026-11-18T12:06:00-05:00",
-      "days_in_stage": 28,
+      "days_in_stage": 29,
       "rep": "Laura Beth Collinson",
       "owner": "Laura Beth Collinson",
       "project_manager": "",
@@ -428,7 +428,7 @@
       "customer": "Ronald Muriel",
       "stage": "Procurement & Scheduling",
       "stage_entered_at": "2026-08-31T10:22:00-04:00",
-      "days_in_stage": 107,
+      "days_in_stage": 108,
       "rep": "Doug Hoffman",
       "owner": "Tiffany Vilayphonh",
       "project_manager": "",
@@ -448,7 +448,7 @@
       "customer": "Farid Ahmed",
       "stage": "On Hold",
       "stage_entered_at": "2026-10-07T11:56:00-04:00",
-      "days_in_stage": 70,
+      "days_in_stage": 71,
       "rep": "Walter Carmona",
       "owner": "Walter Carmona",
       "project_manager": "",
@@ -477,7 +477,7 @@
       "customer": "Sakhaowat Hossain",
       "stage": "Interconnection",
       "stage_entered_at": "2026-11-30T15:40:00-05:00",
-      "days_in_stage": 15,
+      "days_in_stage": 16,
       "rep": "Walter Carmona",
       "owner": "Walter Carmona",
       "project_manager": "",
@@ -533,7 +533,7 @@
       "customer": "Kari Webb",
       "stage": "Inspection",
       "stage_entered_at": "2026-11-18T12:04:00-05:00",
-      "days_in_stage": 28,
+      "days_in_stage": 29,
       "rep": "Scott Webb",
       "owner": "Walter Carmona",
       "project_manager": "",
@@ -541,7 +541,7 @@
       "last_reviewed_by": "",
       "last_review_notes": "",
       "zoho_record_id": "5264387000087270008",
-      "lightreach_finance_status": "requirementStatusChanged",
+      "lightreach_finance_status": "milestoneAchieved",
       "lightreach_ntp_granted_at": "2026-06-23T11:08:15-04:00",
       "lightreach_outstanding_stipulations": "",
       "lightreach_requirement_log": [
@@ -670,6 +670,150 @@
           "previous_status": "pending",
           "reason": "",
           "at": "2026-11-13T15:45:21+00:00"
+        },
+        {
+          "event": "requirementCompleted",
+          "code": "installPackage",
+          "name": "installPackage",
+          "status": "completed",
+          "previous_status": "",
+          "reason": "",
+          "at": "2026-12-16T23:06:59+00:00"
+        },
+        {
+          "event": "requirementStatusChanged",
+          "code": "domesticContentConfirmation",
+          "name": "domesticContentConfirmation",
+          "status": "completed",
+          "previous_status": "submitted",
+          "reason": "",
+          "at": "2026-12-16T23:07:01+00:00"
+        },
+        {
+          "event": "requirementStatusChanged",
+          "code": "installPackage",
+          "name": "installPackage",
+          "status": "completed",
+          "previous_status": "submitted",
+          "reason": "",
+          "at": "2026-12-16T23:07:03+00:00"
+        },
+        {
+          "event": "requirementStatusChanged",
+          "code": "finalDesignApproved",
+          "name": "finalDesignApproved",
+          "status": "completed",
+          "previous_status": "submitted",
+          "reason": "",
+          "at": "2026-12-16T23:07:03+00:00"
+        },
+        {
+          "event": "requirementStatusChanged",
+          "code": "dxfApproved",
+          "name": "dxfApproved",
+          "status": "completed",
+          "previous_status": "submitted",
+          "reason": "",
+          "at": "2026-12-16T23:07:03+00:00"
+        },
+        {
+          "event": "requirementStatusChanged",
+          "code": "shadeReportApproved",
+          "name": "shadeReportApproved",
+          "status": "completed",
+          "previous_status": "submitted",
+          "reason": "",
+          "at": "2026-12-16T23:07:03+00:00"
+        },
+        {
+          "event": "requirementStatusChanged",
+          "code": "planSetApproved",
+          "name": "planSetApproved",
+          "status": "completed",
+          "previous_status": "submitted",
+          "reason": "",
+          "at": "2026-12-16T23:07:03+00:00"
+        },
+        {
+          "event": "requirementStatusChanged",
+          "code": "productionModelApproved",
+          "name": "productionModelApproved",
+          "status": "completed",
+          "previous_status": "submitted",
+          "reason": "",
+          "at": "2026-12-16T23:07:03+00:00"
+        },
+        {
+          "event": "requirementStatusChanged",
+          "code": "permitApproved",
+          "name": "permitApproved",
+          "status": "completed",
+          "previous_status": "submitted",
+          "reason": "",
+          "at": "2026-12-16T23:07:03+00:00"
+        },
+        {
+          "event": "requirementStatusChanged",
+          "code": "installPhotosApproved",
+          "name": "installPhotosApproved",
+          "status": "completed",
+          "previous_status": "submitted",
+          "reason": "",
+          "at": "2026-12-16T23:07:03+00:00"
+        },
+        {
+          "event": "requirementStatusChanged",
+          "code": "projectSitePhotosApproved",
+          "name": "projectSitePhotosApproved",
+          "status": "completed",
+          "previous_status": "submitted",
+          "reason": "",
+          "at": "2026-12-16T23:07:03+00:00"
+        },
+        {
+          "event": "requirementStatusChanged",
+          "code": "roofPhotosApproved",
+          "name": "roofPhotosApproved",
+          "status": "completed",
+          "previous_status": "submitted",
+          "reason": "",
+          "at": "2026-12-16T23:07:03+00:00"
+        },
+        {
+          "event": "requirementStatusChanged",
+          "code": "electricalPhotosApproved",
+          "name": "electricalPhotosApproved",
+          "status": "completed",
+          "previous_status": "submitted",
+          "reason": "",
+          "at": "2026-12-16T23:07:03+00:00"
+        },
+        {
+          "event": "requirementStatusChanged",
+          "code": "storagePhotosApproved",
+          "name": "storagePhotosApproved",
+          "status": "completed",
+          "previous_status": "submitted",
+          "reason": "",
+          "at": "2026-12-16T23:07:03+00:00"
+        },
+        {
+          "event": "requirementStatusChanged",
+          "code": "systemCommissioningApproved",
+          "name": "systemCommissioningApproved",
+          "status": "completed",
+          "previous_status": "submitted",
+          "reason": "",
+          "at": "2026-12-16T23:07:03+00:00"
+        },
+        {
+          "event": "requirementCompleted",
+          "code": "domesticContentConfirmation",
+          "name": "domesticContentConfirmation",
+          "status": "completed",
+          "previous_status": "",
+          "reason": "",
+          "at": "2026-12-16T23:07:06+00:00"
         }
       ],
       "lightreach_milestone_log": [
@@ -680,6 +824,22 @@
           "previous_status": "pending",
           "reason": "",
           "at": "2026-11-13T15:45:16+00:00"
+        },
+        {
+          "event": "milestoneStatusChanged",
+          "milestone": "install",
+          "status": "approved",
+          "previous_status": "submitted",
+          "reason": "",
+          "at": "2026-12-16T23:07:05+00:00"
+        },
+        {
+          "event": "milestoneAchieved",
+          "milestone": "install",
+          "status": "achieved",
+          "previous_status": "",
+          "reason": "",
+          "at": "2026-12-16T23:07:07+00:00"
         }
       ],
       "aurora_project_id": "43bac25d-e86a-48e0-83ef-b7ffe9727143"
@@ -1730,7 +1890,7 @@
       "customer": "Moriam Khatun | 42",
       "stage": "On Hold",
       "stage_entered_at": "2026-10-07T11:58:00-04:00",
-      "days_in_stage": 70,
+      "days_in_stage": 71,
       "rep": "Walter Carmona",
       "owner": "Walter Carmona",
       "project_manager": "",
@@ -2221,7 +2381,7 @@
       "customer": "Nusrat Nisan | 227",
       "stage": "Active Installation",
       "stage_entered_at": "2026-11-10T11:17:00-05:00",
-      "days_in_stage": 36,
+      "days_in_stage": 37,
       "rep": "Walter Carmona",
       "owner": "Walter Carmona",
       "project_manager": "",
@@ -2475,6 +2635,150 @@
           "previous_status": "submitted",
           "reason": "",
           "at": "2026-11-24T20:00:11+00:00"
+        },
+        {
+          "event": "requirementCompleted",
+          "code": "installPackage",
+          "name": "installPackage",
+          "status": "completed",
+          "previous_status": "",
+          "reason": "",
+          "at": "2026-12-16T23:07:09+00:00"
+        },
+        {
+          "event": "requirementCompleted",
+          "code": "domesticContentConfirmation",
+          "name": "domesticContentConfirmation",
+          "status": "completed",
+          "previous_status": "",
+          "reason": "",
+          "at": "2026-12-16T23:07:13+00:00"
+        },
+        {
+          "event": "requirementStatusChanged",
+          "code": "installPackage",
+          "name": "installPackage",
+          "status": "completed",
+          "previous_status": "inProgress",
+          "reason": "",
+          "at": "2026-12-16T23:07:14+00:00"
+        },
+        {
+          "event": "requirementStatusChanged",
+          "code": "finalDesignApproved",
+          "name": "finalDesignApproved",
+          "status": "completed",
+          "previous_status": "inProgress",
+          "reason": "",
+          "at": "2026-12-16T23:07:14+00:00"
+        },
+        {
+          "event": "requirementStatusChanged",
+          "code": "dxfApproved",
+          "name": "dxfApproved",
+          "status": "completed",
+          "previous_status": "inProgress",
+          "reason": "",
+          "at": "2026-12-16T23:07:14+00:00"
+        },
+        {
+          "event": "requirementStatusChanged",
+          "code": "shadeReportApproved",
+          "name": "shadeReportApproved",
+          "status": "completed",
+          "previous_status": "inProgress",
+          "reason": "",
+          "at": "2026-12-16T23:07:14+00:00"
+        },
+        {
+          "event": "requirementStatusChanged",
+          "code": "planSetApproved",
+          "name": "planSetApproved",
+          "status": "completed",
+          "previous_status": "inProgress",
+          "reason": "",
+          "at": "2026-12-16T23:07:14+00:00"
+        },
+        {
+          "event": "requirementStatusChanged",
+          "code": "productionModelApproved",
+          "name": "productionModelApproved",
+          "status": "completed",
+          "previous_status": "inProgress",
+          "reason": "",
+          "at": "2026-12-16T23:07:14+00:00"
+        },
+        {
+          "event": "requirementStatusChanged",
+          "code": "permitApproved",
+          "name": "permitApproved",
+          "status": "completed",
+          "previous_status": "inProgress",
+          "reason": "",
+          "at": "2026-12-16T23:07:14+00:00"
+        },
+        {
+          "event": "requirementStatusChanged",
+          "code": "installPhotosApproved",
+          "name": "installPhotosApproved",
+          "status": "completed",
+          "previous_status": "inProgress",
+          "reason": "",
+          "at": "2026-12-16T23:07:14+00:00"
+        },
+        {
+          "event": "requirementStatusChanged",
+          "code": "projectSitePhotosApproved",
+          "name": "projectSitePhotosApproved",
+          "status": "completed",
+          "previous_status": "inProgress",
+          "reason": "",
+          "at": "2026-12-16T23:07:14+00:00"
+        },
+        {
+          "event": "requirementStatusChanged",
+          "code": "roofPhotosApproved",
+          "name": "roofPhotosApproved",
+          "status": "completed",
+          "previous_status": "inProgress",
+          "reason": "",
+          "at": "2026-12-16T23:07:14+00:00"
+        },
+        {
+          "event": "requirementStatusChanged",
+          "code": "electricalPhotosApproved",
+          "name": "electricalPhotosApproved",
+          "status": "completed",
+          "previous_status": "inProgress",
+          "reason": "",
+          "at": "2026-12-16T23:07:14+00:00"
+        },
+        {
+          "event": "requirementStatusChanged",
+          "code": "storagePhotosApproved",
+          "name": "storagePhotosApproved",
+          "status": "completed",
+          "previous_status": "inProgress",
+          "reason": "",
+          "at": "2026-12-16T23:07:14+00:00"
+        },
+        {
+          "event": "requirementStatusChanged",
+          "code": "systemCommissioningApproved",
+          "name": "systemCommissioningApproved",
+          "status": "completed",
+          "previous_status": "inProgress",
+          "reason": "",
+          "at": "2026-12-16T23:07:14+00:00"
+        },
+        {
+          "event": "requirementStatusChanged",
+          "code": "domesticContentConfirmation",
+          "name": "domesticContentConfirmation",
+          "status": "completed",
+          "previous_status": "submitted",
+          "reason": "",
+          "at": "2026-12-16T23:07:15+00:00"
         }
       ],
       "lightreach_milestone_log": [
@@ -2485,6 +2789,22 @@
           "previous_status": "pending",
           "reason": "",
           "at": "2026-11-24T18:52:53+00:00"
+        },
+        {
+          "event": "milestoneAchieved",
+          "milestone": "install",
+          "status": "achieved",
+          "previous_status": "",
+          "reason": "",
+          "at": "2026-12-16T23:07:10+00:00"
+        },
+        {
+          "event": "milestoneStatusChanged",
+          "milestone": "install",
+          "status": "approved",
+          "previous_status": "submitted",
+          "reason": "",
+          "at": "2026-12-16T23:07:12+00:00"
         }
       ],
       "aurora_project_id": "7f0806bf-3d50-4565-a98c-048d8b159425"
@@ -2523,7 +2843,7 @@
       "customer": "Nilo Torres",
       "stage": "On Hold",
       "stage_entered_at": "2026-04-15T11:00:00-04:00",
-      "days_in_stage": 245,
+      "days_in_stage": 246,
       "rep": "Walter Carmona",
       "owner": "Walter Carmona",
       "project_manager": "David Fargnoli",
@@ -2563,7 +2883,7 @@
       "customer": "John Fiorello",
       "stage": "On Hold",
       "stage_entered_at": "2026-04-15T11:00:00-04:00",
-      "days_in_stage": 245,
+      "days_in_stage": 246,
       "rep": "Jenna Stockwell",
       "owner": "Jenna Stockwell",
       "project_manager": "David Fargnoli",
@@ -2583,7 +2903,7 @@
       "customer": "Ricardo Ocasio | Aileen Encinas",
       "stage": "On Hold",
       "stage_entered_at": "2026-04-15T11:00:00-04:00",
-      "days_in_stage": 245,
+      "days_in_stage": 246,
       "rep": "Jihad Shaheer",
       "owner": "Jihad (Jay) Shaheer",
       "project_manager": "David Fargnoli",
@@ -2603,7 +2923,7 @@
       "customer": "Daniel DeTuccio | Donna Petruska",
       "stage": "Energized",
       "stage_entered_at": "2026-11-18T12:08:00-05:00",
-      "days_in_stage": 28,
+      "days_in_stage": 29,
       "rep": "Erik Williams",
       "owner": "Erik Williams",
       "project_manager": "David Fargnoli",
@@ -2643,7 +2963,7 @@
       "customer": "Michael Duke",
       "stage": "Inspection",
       "stage_entered_at": "2026-04-28T10:18:00-04:00",
-      "days_in_stage": 232,
+      "days_in_stage": 233,
       "rep": "Frederick Stevens",
       "owner": "Fred Stevens",
       "project_manager": "David Fargnoli",
@@ -2683,7 +3003,7 @@
       "customer": "Jan Berman",
       "stage": "Interconnection",
       "stage_entered_at": "2026-06-01T09:35:00-04:00",
-      "days_in_stage": 198,
+      "days_in_stage": 199,
       "rep": "Fred Stevens",
       "owner": "Fred Stevens",
       "project_manager": "David Fargnoli",
@@ -2703,7 +3023,7 @@
       "customer": "GVFC ASnell (Commercial)",
       "stage": "On Hold",
       "stage_entered_at": "2026-04-15T11:00:00-04:00",
-      "days_in_stage": 245,
+      "days_in_stage": 246,
       "rep": "",
       "owner": "Test User",
       "project_manager": "David Fargnoli",
@@ -2723,7 +3043,7 @@
       "customer": "Alex Starr | Commercial",
       "stage": "Permitting",
       "stage_entered_at": "2026-04-16T00:00:00-04:00",
-      "days_in_stage": 244,
+      "days_in_stage": 245,
       "rep": "Jim Trolice",
       "owner": "Jim Trolice",
       "project_manager": "David Fargnoli",
