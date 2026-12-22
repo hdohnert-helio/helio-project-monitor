@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-22T17:53:57.961694Z",
-  "generated_at_label": "Tue Dec 22, 2026 · 12:53 PM ET",
+  "generated_at": "2026-12-22T22:52:55.443685Z",
+  "generated_at_label": "Tue Dec 22, 2026 · 5:52 PM ET",
   "canvas_id": "5264387000040853100",
   "project_count": 5,
   "projects": [
@@ -29,7 +29,7 @@
       "customer": "Gene Feola",
       "stage": "Energized",
       "stage_entered_at": "2026-12-15T14:19:00-05:00",
-      "days_in_stage": 6,
+      "days_in_stage": 7,
       "rep": "Doug Hoffman",
       "owner": "Tiffany Vilayphonh",
       "project_manager": "",
@@ -89,7 +89,7 @@
       "customer": "Richard Desrochers",
       "stage": "On Hold",
       "stage_entered_at": "2026-05-05T14:33:00-04:00",
-      "days_in_stage": 230,
+      "days_in_stage": 231,
       "rep": "Doug Hoffman",
       "owner": "Tiffany Vilayphonh",
       "project_manager": "David Fargnoli",

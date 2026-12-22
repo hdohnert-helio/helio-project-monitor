@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T17:53:57.961694Z",
+  "generated_at": "2026-12-22T22:52:55.443685Z",
   "cutoff": "2026-04-16T00:00:00-04:00",
   "project_count": 26,
   "transitions": [
@@ -111,7 +111,7 @@
       "stage": "Witness Test / PTO",
       "sample_count": 19,
       "open_count": 2,
-      "median_days": 33.941607418703704,
+      "median_days": 34.14921716396991,
       "p75_days": 48.51225889619213
     },
     {
