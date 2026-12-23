@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-22T22:52:55.443685Z",
-  "today": "2026-12-22",
+  "generated_at": "2026-12-23T17:47:24.894515Z",
+  "today": "2026-12-23",
   "weeks": [
     {
       "index": 0,
@@ -185,7 +185,7 @@
           "label": "Pre-install (60%)",
           "pct": 0.6,
           "dollars": 50911.2,
-          "forecast_date": "2026-12-19",
+          "forecast_date": "2026-12-20",
           "anchor_source": "today + 4d (Procurement & Scheduling(4d)) + 0d lag − 7d (pre-install)",
           "status": "on_track",
           "bucket": "Wk 12/21"
@@ -194,7 +194,7 @@
           "label": "Substantial completion (20%)",
           "pct": 0.2,
           "dollars": 16970.4,
-          "forecast_date": "2027-01-05",
+          "forecast_date": "2027-01-06",
           "anchor_source": "today + 14d (Procurement & Scheduling(4d) + Active Installation(10d)) + 0d lag",
           "status": "on_track",
           "bucket": "Wk 01/04"
@@ -203,7 +203,7 @@
       "next_milestone": "Pre-install (60%)",
       "next_milestone_pct": 0.6,
       "next_dollar": 50911.2,
-      "forecast_date": "2026-12-19",
+      "forecast_date": "2026-12-20",
       "anchor_source": "today + 4d (Procurement & Scheduling(4d)) + 0d lag − 7d (pre-install)",
       "status": "on_track",
       "flags": [
@@ -276,7 +276,7 @@
           "label": "Substantial completion (20%)",
           "pct": 0.2,
           "dollars": 9481.5,
-          "forecast_date": "2027-01-05",
+          "forecast_date": "2027-01-06",
           "anchor_source": "today + 14d (Procurement & Scheduling(4d) + Active Installation(10d)) + 0d lag",
           "status": "on_track",
           "bucket": "Wk 01/04"
@@ -285,7 +285,7 @@
       "next_milestone": "Substantial completion (20%)",
       "next_milestone_pct": 0.2,
       "next_dollar": 9481.5,
-      "forecast_date": "2027-01-05",
+      "forecast_date": "2027-01-06",
       "anchor_source": "today + 14d (Procurement & Scheduling(4d) + Active Installation(10d)) + 0d lag",
       "status": "on_track",
       "flags": [

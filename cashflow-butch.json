@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-22T22:52:55.443685Z",
-  "today": "2026-12-22",
+  "generated_at": "2026-12-23T17:47:24.894515Z",
+  "today": "2026-12-23",
   "weeks": [
     {
       "index": 0,
@@ -81,13 +81,13 @@
     "Wk 01/04": 0.0,
     "Wk 01/11": 0.0,
     "Wk 01/18": 0.0,
-    "Wk 01/25": 9632.0,
-    "Wk 02/01": 0.0,
+    "Wk 01/25": 0.0,
+    "Wk 02/01": 9632.0,
     "Wk 02/08": 32518.32,
     "Wk 02/15": 0.0,
     "Wk 02/22": 0.0,
-    "Wk 03/01": 8129.58,
-    "Wk 03/08": 0.0,
+    "Wk 03/01": 0.0,
+    "Wk 03/08": 8129.58,
     "Past-due": 38528.0,
     "Beyond 12 wks": 0.0
   },
@@ -121,7 +121,7 @@
           "label": "Install package (80%)",
           "pct": 0.8,
           "dollars": 32518.32,
-          "forecast_date": "2027-02-09",
+          "forecast_date": "2027-02-10",
           "anchor_source": "today + 35d (Interconnection(14d) + Permitting(7d) + Procurement & Scheduling(4d) + Active Installation(10d)) + 14d lag",
           "status": "on_track",
           "bucket": "Wk 02/08"
@@ -130,16 +130,16 @@
           "label": "Activation package (20%)",
           "pct": 0.2,
           "dollars": 8129.58,
-          "forecast_date": "2027-03-07",
+          "forecast_date": "2027-03-08",
           "anchor_source": "today + 61d (Interconnection(14d) + Permitting(7d) + Procurement & Scheduling(4d) + Active Installation(10d) + Inspection(5d) + Witness Test / PTO(21d)) + 14d lag",
           "status": "on_track",
-          "bucket": "Wk 03/01"
+          "bucket": "Wk 03/08"
         }
       ],
       "next_milestone": "Install package (80%)",
       "next_milestone_pct": 0.8,
       "next_dollar": 32518.32,
-      "forecast_date": "2027-02-09",
+      "forecast_date": "2027-02-10",
       "anchor_source": "today + 35d (Interconnection(14d) + Permitting(7d) + Procurement & Scheduling(4d) + Active Installation(10d)) + 14d lag",
       "status": "on_track",
       "flags": [
@@ -176,10 +176,10 @@
           "label": "Activation package (20%)",
           "pct": 0.2,
           "dollars": 9632.0,
-          "forecast_date": "2027-01-31",
+          "forecast_date": "2027-02-01",
           "anchor_source": "today + 26d (Inspection(5d) + Witness Test / PTO(21d)) + 14d lag",
           "status": "on_track",
-          "bucket": "Wk 01/25"
+          "bucket": "Wk 02/01"
         }
       ],
       "next_milestone": "Install package (80%)",
@@ -222,10 +222,10 @@
           "label": "Activation package (20%)",
           "pct": 0.2,
           "dollars": 0.0,
-          "forecast_date": "2027-01-31",
+          "forecast_date": "2027-02-01",
           "anchor_source": "today + 26d (Inspection(5d) + Witness Test / PTO(21d)) + 14d lag",
           "status": "on_track",
-          "bucket": "Wk 01/25"
+          "bucket": "Wk 02/01"
         }
       ],
       "next_milestone": "Install package (80%)",
@@ -269,7 +269,7 @@
           "label": "Activation package (20%)",
           "pct": 0.2,
           "dollars": 0.0,
-          "forecast_date": "2027-01-26",
+          "forecast_date": "2027-01-27",
           "anchor_source": "today + 21d (Witness Test / PTO(21d)) + 14d lag",
           "status": "on_track",
           "bucket": "Wk 01/25"
@@ -278,7 +278,7 @@
       "next_milestone": "Activation package (20%)",
       "next_milestone_pct": 0.2,
       "next_dollar": 0.0,
-      "forecast_date": "2027-01-26",
+      "forecast_date": "2027-01-27",
       "anchor_source": "today + 21d (Witness Test / PTO(21d)) + 14d lag",
       "status": "on_track",
       "flags": [
@@ -306,7 +306,7 @@
           "label": "Install package (80%)",
           "pct": 0.8,
           "dollars": 0.0,
-          "forecast_date": "2027-01-26",
+          "forecast_date": "2027-01-27",
           "anchor_source": "today + 21d (Permitting(7d) + Procurement & Scheduling(4d) + Active Installation(10d)) + 14d lag",
           "status": "on_track",
           "bucket": "Wk 01/25"
@@ -315,16 +315,16 @@
           "label": "Activation package (20%)",
           "pct": 0.2,
           "dollars": 0.0,
-          "forecast_date": "2027-02-21",
+          "forecast_date": "2027-02-22",
           "anchor_source": "today + 47d (Permitting(7d) + Procurement & Scheduling(4d) + Active Installation(10d) + Inspection(5d) + Witness Test / PTO(21d)) + 14d lag",
           "status": "on_track",
-          "bucket": "Wk 02/15"
+          "bucket": "Wk 02/22"
         }
       ],
       "next_milestone": "Install package (80%)",
       "next_milestone_pct": 0.8,
       "next_dollar": 0.0,
-      "forecast_date": "2027-01-26",
+      "forecast_date": "2027-01-27",
       "anchor_source": "today + 21d (Permitting(7d) + Procurement & Scheduling(4d) + Active Installation(10d)) + 14d lag",
       "status": "on_track",
       "flags": [
@@ -361,7 +361,7 @@
           "label": "Activation package (20%)",
           "pct": 0.2,
           "dollars": 0.0,
-          "forecast_date": "2027-01-26",
+          "forecast_date": "2027-01-27",
           "anchor_source": "today + 21d (Witness Test / PTO(21d)) + 14d lag",
           "status": "on_track",
           "bucket": "Wk 01/25"
@@ -370,7 +370,7 @@
       "next_milestone": "Activation package (20%)",
       "next_milestone_pct": 0.2,
       "next_dollar": 0.0,
-      "forecast_date": "2027-01-26",
+      "forecast_date": "2027-01-27",
       "anchor_source": "today + 21d (Witness Test / PTO(21d)) + 14d lag",
       "status": "on_track",
       "flags": [
@@ -398,7 +398,7 @@
           "label": "Install package (80%)",
           "pct": 0.8,
           "dollars": 0.0,
-          "forecast_date": "2027-01-15",
+          "forecast_date": "2027-01-16",
           "anchor_source": "today + 10d (Active Installation(10d)) + 14d lag",
           "status": "on_track",
           "bucket": "Wk 01/11"
@@ -407,7 +407,7 @@
           "label": "Activation package (20%)",
           "pct": 0.2,
           "dollars": 0.0,
-          "forecast_date": "2027-02-10",
+          "forecast_date": "2027-02-11",
           "anchor_source": "today + 36d (Active Installation(10d) + Inspection(5d) + Witness Test / PTO(21d)) + 14d lag",
           "status": "on_track",
           "bucket": "Wk 02/08"
@@ -416,7 +416,7 @@
       "next_milestone": "Install package (80%)",
       "next_milestone_pct": 0.8,
       "next_dollar": 0.0,
-      "forecast_date": "2027-01-15",
+      "forecast_date": "2027-01-16",
       "anchor_source": "today + 10d (Active Installation(10d)) + 14d lag",
       "status": "on_track",
       "flags": [
