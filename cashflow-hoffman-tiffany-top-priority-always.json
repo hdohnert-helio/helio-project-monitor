@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-23T22:44:36.423508Z",
-  "today": "2026-12-23",
+  "generated_at": "2026-12-24T17:36:22.079265Z",
+  "today": "2026-12-24",
   "weeks": [
     {
       "index": 0,
@@ -95,7 +95,7 @@
     "project_count": 4,
     "total_outstanding": 139611.1,
     "total_collected": 85203.6,
-    "this_week": 0.0,
+    "this_week": 50911.2,
     "next_30_days": 26451.9,
     "past_due": 7576.8,
     "beyond_12_wks": 0.0
@@ -185,7 +185,7 @@
           "label": "Pre-install (60%)",
           "pct": 0.6,
           "dollars": 50911.2,
-          "forecast_date": "2026-12-20",
+          "forecast_date": "2026-12-21",
           "anchor_source": "today + 4d (Procurement & Scheduling(4d)) + 0d lag − 7d (pre-install)",
           "status": "on_track",
           "bucket": "Wk 12/21"
@@ -194,7 +194,7 @@
           "label": "Substantial completion (20%)",
           "pct": 0.2,
           "dollars": 16970.4,
-          "forecast_date": "2027-01-06",
+          "forecast_date": "2027-01-07",
           "anchor_source": "today + 14d (Procurement & Scheduling(4d) + Active Installation(10d)) + 0d lag",
           "status": "on_track",
           "bucket": "Wk 01/04"
@@ -203,7 +203,7 @@
       "next_milestone": "Pre-install (60%)",
       "next_milestone_pct": 0.6,
       "next_dollar": 50911.2,
-      "forecast_date": "2026-12-20",
+      "forecast_date": "2026-12-21",
       "anchor_source": "today + 4d (Procurement & Scheduling(4d)) + 0d lag − 7d (pre-install)",
       "status": "on_track",
       "flags": [
@@ -276,7 +276,7 @@
           "label": "Substantial completion (20%)",
           "pct": 0.2,
           "dollars": 9481.5,
-          "forecast_date": "2027-01-06",
+          "forecast_date": "2027-01-07",
           "anchor_source": "today + 14d (Procurement & Scheduling(4d) + Active Installation(10d)) + 0d lag",
           "status": "on_track",
           "bucket": "Wk 01/04"
@@ -285,7 +285,7 @@
       "next_milestone": "Substantial completion (20%)",
       "next_milestone_pct": 0.2,
       "next_dollar": 9481.5,
-      "forecast_date": "2027-01-06",
+      "forecast_date": "2027-01-07",
       "anchor_source": "today + 14d (Procurement & Scheduling(4d) + Active Installation(10d)) + 0d lag",
       "status": "on_track",
       "flags": [
