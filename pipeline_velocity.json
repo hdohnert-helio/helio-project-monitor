@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T16:47:46.033558Z",
+  "generated_at": "2026-12-26T21:36:02.748605Z",
   "cutoff": "2026-04-16T00:00:00-04:00",
   "project_count": 44,
   "transitions": [
@@ -104,7 +104,7 @@
       "stage": "Inspection",
       "sample_count": 38,
       "open_count": 5,
-      "median_days": 18.971379089074077,
+      "median_days": 19.07147581967014,
       "p75_days": 33.9098542063368
     },
     {
@@ -112,7 +112,7 @@
       "sample_count": 30,
       "open_count": 5,
       "median_days": 35.73776305196181,
-      "p75_days": 52.44738426787326
+      "p75_days": 52.4974326331713
     },
     {
       "stage": "Energized",
