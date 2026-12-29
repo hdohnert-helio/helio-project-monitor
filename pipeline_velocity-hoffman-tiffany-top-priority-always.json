@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T21:25:01.344221Z",
+  "generated_at": "2026-12-29T18:40:31.339027Z",
   "cutoff": "2026-04-16T00:00:00-04:00",
   "project_count": 8,
   "transitions": [
@@ -91,7 +91,7 @@
       "sample_count": 11,
       "open_count": 3,
       "median_days": 18.192376506296295,
-      "p75_days": 57.207345900839115
+      "p75_days": 57.65022781522569
     },
     {
       "stage": "Active Installation",
